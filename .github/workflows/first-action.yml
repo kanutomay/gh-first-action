@@ -1,0 +1,10 @@
+name: First Workflow # workflow name
+on: workflow_dispatch # defines the triggering events
+jobs:  # placeholder for all workflow jobs
+  first-job: # job-id
+    runs-on: ubuntu-latest # defines the runner(s) of the job
+    steps: # Lists of steps
+      - name: Print greeting
+        run: echo "Hellow World!"
+      - name: Print goodbye
+        run: echo "Done - bye!"
